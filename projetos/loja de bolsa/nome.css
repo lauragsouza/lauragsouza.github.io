@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&family=Lexend:wght@100..900&family=Oswald:wght@200..700&display=swap');
+
+*{
+    color: black;
+    font-family: "Lexend Deca";
+    
+}
+
+
+
+.oi {
+    color: black;
+    font-family: "Lexend Deca";
+    font-size: larger
+}
+
+
+.letra {
+    font-size: large;
+}
+
+.patrocinadores {
+
+    font-size: large;
+}
+
+
